@@ -1,4 +1,4 @@
-# GFW White List 
+# GFW White List [中文版本](https://github.com/R0uter/gfw_whitelist/wiki/Home_chi)
 
 [autoproxy.pac](https://autoproxy.org) (GFW List) is a black list that contains blocked Internet domain, in order to use that, you need to update the gfwlist frequently, if you not to do so, maybe you could not access some website which GFWed recently.
 
@@ -36,7 +36,7 @@ You can change `okToLoadBalance` value to `true` to use the load balance feature
     Different port or ip, and do not lose the comma!
     
 
-As you see, `wall_proxy` is a array, you can add most ten proxy to load balance! But three is good enough.
+As you see, `wall_proxy` is an array, you can add most ten proxy to load balance! But three is good enough.
 
 There is one more thing you should know, load balance is domain-based load balance, so it would not accelorate video or download something. Also notice: do not use this feature if your proxys not speed same.
 
