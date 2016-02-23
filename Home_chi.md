@@ -14,7 +14,7 @@
 
 下载`whitelist.pac`，编辑服务器 IP 地址以及代理类型，然后配置你的浏览器加载`whitelist.pac`即可。
 
-	var wall_proxy = new Array( "SOCKS5 127.0.0.1:1080; SOCKS 127.0.0.1:1080;",
+	var proxy = new Array( "SOCKS5 127.0.0.1:1080; SOCKS 127.0.0.1:1080;",
 	Change the type of proxy,it also can be 'HTTPS'
     注意要同时编辑 SOCKS5 和 SOCKS 的配置。
 
@@ -35,7 +35,7 @@
     "SOCKS5 127.0.0.1:1083; SOCKS 127.0.0.1:1083;",
     使用不同的IP或者端口，注意别丢了逗号!
     
-如你所见，`wall_proxy`是一个数组，你可以添加最多十条代理来做负载均衡！不过三条已经足够多了。
+如你所见，`proxy`是一个数组，你可以添加最多十条代理来做负载均衡！不过三条已经足够多了。
 
 最后一点，负载均衡只是简单粗暴的基于域名的负载均衡，所以它不会对下载和视频生效。同时也要注意：如果你的代理速度不能做到基本一致，那你不应该使用它。
 
@@ -43,15 +43,15 @@ PAC 的性能 (100,000 次重复)
 ----------------
     firefox  
     whitelist.pac 80ms 
-    load balabce: whitelist.pac 94ms
+    load balabce: whitelist.pac 90ms
 
     chrome  
-    whitelist.pac 136ms
-    load balabce: whitelist.pac 196ms
+    whitelist.pac 120ms
+    load balabce: whitelist.pac 170ms
 
     safari  
-    whitelist.pac 119ms  
-    load balabce: whitelist.pac 120ms  
+    whitelist.pac 80ms  
+    load balabce: whitelist.pac 84ms  
 
 感谢 
 ------------
