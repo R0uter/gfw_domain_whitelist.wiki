@@ -1,4 +1,4 @@
-# GFW White List [中文版本](https://github.com/R0uter/gfw_whitelist/wiki/Home_chi)
+# GFW Domain White List [中文版本](https://github.com/R0uter/gfw_whitelist/wiki/Home_chi)
 
 [autoproxy.pac](https://autoproxy.org) (GFW List) is a black list that contains blocked Internet domain, in order to use that, you need to update the gfwlist frequently, if you not to do so, maybe you could not access some website which GFWed recently.
 
