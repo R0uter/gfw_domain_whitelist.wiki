@@ -1,4 +1,4 @@
-# GFW 白名单 
+# GFW 域名白名单 
 
 [autoproxy.pac](https://autoproxy.org) (GFW List) 是一个包含被墙网站域名的黑名单，你需要经常更新它才能正常使用，如果不这样做，你就有可能无法访问最近被墙的网站了。
 
