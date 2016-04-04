@@ -8,7 +8,7 @@
 
 要使用这个 PAC 文件，你可能得需要一个不计流量的代理服务。
 
->我会在不久的将来写一个爬虫来自动更新白名单——不过目前还没有实现啦。
+域名白名单列表来自这个项目[Spider for GFW white domain list](https://github.com/R0uter/gfw_domain_whitelist_spider)
 
 ## 如何使用 
 
