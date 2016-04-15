@@ -8,7 +8,7 @@
 
 要使用这个 PAC 文件，你可能得需要一个不计流量的代理服务。
 
-域名白名单列表来自这个项目[Spider for GFW white domain list](https://github.com/R0uter/gfw_domain_whitelist_spider)
+域名白名单列表来自这个项目[felixonmars dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list)
 
 ## 如何使用 
 
@@ -23,10 +23,7 @@
 
 执行终端命令 `$python main.py`.
 
-然后`whitelist.pac`就会被更新了，在此之前，你可以编辑`lists/custom.py`来添加其他已知的但不在白名单中的网站。
-
->强烈推荐你提交 issues 或者 pull requset 来把你的 `custom.py` 推送给我!
-
+然后`whitelist.pac`就会被更新了。
 
 ### 负载均衡
 
@@ -41,24 +38,25 @@
 
 PAC 的性能 (100,000 次重复)
 ----------------
-    firefox  
-    whitelist.pac 80ms 
-    load balabce: whitelist.pac 90ms
+    
+    Firefox  
+    whitelist.pac 50ms 
+    load balabce: whitelist.pac 40ms
 
-    chrome  
-    whitelist.pac 120ms
-    load balabce: whitelist.pac 170ms
+    Chrome  
+    whitelist.pac 70ms
+    load balabce: whitelist.pac 68ms
 
-    safari  
-    whitelist.pac 80ms  
-    load balabce: whitelist.pac 84ms  
+    Safari  
+    whitelist.pac 50ms  
+    load balabce: whitelist.pac 44ms  
 
 感谢 
 ------------
 [breakwa11 gfw_whitelist](https://github.com/breakwa11/gfw_whitelist)  
 [n0wa11 gfw_whitelist](https://github.com/n0wa11/gfw_whitelist)  
 [clowwindy gfwlist2pac](https://github.com/clowwindy/gfwlist2pac)  
-[Leask Flora_Pac](https://github.com/Leask/Flora_Pac)
+[felixonmars dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list)
 
 ##MIT License (MIT)
 
